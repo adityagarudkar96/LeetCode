@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/adityagarudkar96/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0485-max-consecutive-ones](https://github.com/adityagarudkar96/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/adityagarudkar96/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1470-shuffle-the-array](https://github.com/adityagarudkar96/LeetCode/tree/master/1470-shuffle-the-array) |
@@ -41,5 +42,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/adityagarudkar96/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/adityagarudkar96/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/adityagarudkar96/LeetCode/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
