@@ -31,10 +31,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0485-max-consecutive-ones](https://github.com/adityagarudkar96/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/adityagarudkar96/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1470-shuffle-the-array](https://github.com/adityagarudkar96/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/adityagarudkar96/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/adityagarudkar96/LeetCode/tree/master/1929-concatenation-of-array) |
+## Binary Search
+|  |
+| ------- |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/adityagarudkar96/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 <!---LeetCode Topics End-->
