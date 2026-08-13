@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/adityagarudkar96/LeetCode/tree/master/0006-zigzag-conversion) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/adityagarudkar96/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0451-sort-characters-by-frequency](https://github.com/adityagarudkar96/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [0784-letter-case-permutation](https://github.com/adityagarudkar96/LeetCode/tree/master/0784-letter-case-permutation) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityagarudkar96/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Sorting
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/adityagarudkar96/LeetCode/tree/master/0078-subsets) |
 | [0645-set-mismatch](https://github.com/adityagarudkar96/LeetCode/tree/master/0645-set-mismatch) |
+| [0784-letter-case-permutation](https://github.com/adityagarudkar96/LeetCode/tree/master/0784-letter-case-permutation) |
 ## Counting Sort
 |  |
 | ------- |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/adityagarudkar96/LeetCode/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/adityagarudkar96/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/adityagarudkar96/LeetCode/tree/master/0078-subsets) |
+| [0784-letter-case-permutation](https://github.com/adityagarudkar96/LeetCode/tree/master/0784-letter-case-permutation) |
 ## Sliding Window
 |  |
 | ------- |
