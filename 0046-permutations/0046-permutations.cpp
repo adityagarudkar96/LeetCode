@@ -1,30 +1,24 @@
 class Solution {
 public:
-    void find(vector<int>& nums, vector<vector<int>>& ans,vector<int> temp, vector<bool>& used){
-        if(temp.size()==nums.size()){
-            ans.push_back(temp);
-            return;
-        }
-        
-        for(int j = 0; j < nums.size(); j++){
-            if(used[j]) continue;
+    void find(vector<int>& nums, vector<vector<int>>& ans, int idx){
+       if(idx == nums.size()){
+        ans.push_back(nums);
+        return;
+       }
 
-            used[j] = true;
-            temp.push_back(nums[j]);
-
-            find(nums,ans,temp,used);
-            used[j] = false;
-            temp.pop_back();
-        }
+       for(int i = idx; i < nums.size(); i++){
+        swap(nums[idx],nums[i]);
+        find(nums,ans,idx+1);
+        swap(nums[idx],nums[i]);
+       }
 
     }
 
     vector<vector<int>> permute(vector<int>& nums) {
         vector<vector<int>> ans;
-        vector<int> temp;
-        vector<bool> used(nums.size(), false);
 
-        find(nums,ans,temp,used);
+        find(nums,ans,0);
+
         return ans;
     }
 };
