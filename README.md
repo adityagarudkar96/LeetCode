@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/adityagarudkar96/LeetCode/tree/master/0006-zigzag-conversion) |
+| [0008-string-to-integer-atoi](https://github.com/adityagarudkar96/LeetCode/tree/master/0008-string-to-integer-atoi) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/adityagarudkar96/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0451-sort-characters-by-frequency](https://github.com/adityagarudkar96/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0784-letter-case-permutation](https://github.com/adityagarudkar96/LeetCode/tree/master/0784-letter-case-permutation) |
