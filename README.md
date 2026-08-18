@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/adityagarudkar96/LeetCode/tree/master/0047-permutations-ii) |
+| [0075-sort-colors](https://github.com/adityagarudkar96/LeetCode/tree/master/0075-sort-colors) |
 | [0451-sort-characters-by-frequency](https://github.com/adityagarudkar96/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0645-set-mismatch](https://github.com/adityagarudkar96/LeetCode/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/adityagarudkar96/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/adityagarudkar96/LeetCode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/adityagarudkar96/LeetCode/tree/master/0051-n-queens) |
 | [0074-search-a-2d-matrix](https://github.com/adityagarudkar96/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/adityagarudkar96/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/adityagarudkar96/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/adityagarudkar96/LeetCode/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/adityagarudkar96/LeetCode/tree/master/0216-combination-sum-iii) |
@@ -144,4 +146,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/adityagarudkar96/LeetCode/tree/master/0051-n-queens) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/adityagarudkar96/LeetCode/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/adityagarudkar96/LeetCode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/adityagarudkar96/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
