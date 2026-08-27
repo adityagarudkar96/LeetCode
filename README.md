@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/adityagarudkar96/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0645-set-mismatch](https://github.com/adityagarudkar96/LeetCode/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/adityagarudkar96/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2540-minimum-common-value](https://github.com/adityagarudkar96/LeetCode/tree/master/2540-minimum-common-value) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/adityagarudkar96/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adityagarudkar96/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/adityagarudkar96/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/adityagarudkar96/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1539-kth-missing-positive-number](https://github.com/adityagarudkar96/LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1929-concatenation-of-array](https://github.com/adityagarudkar96/LeetCode/tree/master/1929-concatenation-of-array) |
+| [2540-minimum-common-value](https://github.com/adityagarudkar96/LeetCode/tree/master/2540-minimum-common-value) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/adityagarudkar96/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/adityagarudkar96/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/adityagarudkar96/LeetCode/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/adityagarudkar96/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/adityagarudkar96/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/adityagarudkar96/LeetCode/tree/master/1539-kth-missing-positive-number) |
+| [2540-minimum-common-value](https://github.com/adityagarudkar96/LeetCode/tree/master/2540-minimum-common-value) |
 ## Matrix
 |  |
 | ------- |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/adityagarudkar96/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/adityagarudkar96/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/adityagarudkar96/LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [2540-minimum-common-value](https://github.com/adityagarudkar96/LeetCode/tree/master/2540-minimum-common-value) |
 ## Quicksort
 |  |
 | ------- |
