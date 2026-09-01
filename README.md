@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/adityagarudkar96/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/adityagarudkar96/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/adityagarudkar96/LeetCode/tree/master/0090-subsets-ii) |
+| [0118-pascals-triangle](https://github.com/adityagarudkar96/LeetCode/tree/master/0118-pascals-triangle) |
 | [0216-combination-sum-iii](https://github.com/adityagarudkar96/LeetCode/tree/master/0216-combination-sum-iii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adityagarudkar96/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/adityagarudkar96/LeetCode/tree/master/0485-max-consecutive-ones) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/adityagarudkar96/LeetCode/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/adityagarudkar96/LeetCode/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
