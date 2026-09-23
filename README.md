@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/adityagarudkar96/LeetCode/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/adityagarudkar96/LeetCode/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/adityagarudkar96/LeetCode/tree/master/1025-divisor-game) |
 | [1922-count-good-numbers](https://github.com/adityagarudkar96/LeetCode/tree/master/1922-count-good-numbers) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/adityagarudkar96/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/adityagarudkar96/LeetCode/tree/master/3870-count-commas-in-range) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/adityagarudkar96/LeetCode/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/adityagarudkar96/LeetCode/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/adityagarudkar96/LeetCode/tree/master/1025-divisor-game) |
 ## Recursion
 |  |
 | ------- |
@@ -209,4 +211,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/adityagarudkar96/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityagarudkar96/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/adityagarudkar96/LeetCode/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/adityagarudkar96/LeetCode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/adityagarudkar96/LeetCode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
