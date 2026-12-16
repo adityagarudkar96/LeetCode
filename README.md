@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/adityagarudkar96/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0451-sort-characters-by-frequency](https://github.com/adityagarudkar96/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0784-letter-case-permutation](https://github.com/adityagarudkar96/LeetCode/tree/master/0784-letter-case-permutation) |
+| [1598-crawler-log-folder](https://github.com/adityagarudkar96/LeetCode/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityagarudkar96/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/adityagarudkar96/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/adityagarudkar96/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/adityagarudkar96/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/adityagarudkar96/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1539-kth-missing-positive-number](https://github.com/adityagarudkar96/LeetCode/tree/master/1539-kth-missing-positive-number) |
+| [1598-crawler-log-folder](https://github.com/adityagarudkar96/LeetCode/tree/master/1598-crawler-log-folder) |
 | [1929-concatenation-of-array](https://github.com/adityagarudkar96/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2540-minimum-common-value](https://github.com/adityagarudkar96/LeetCode/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/adityagarudkar96/LeetCode/tree/master/2553-separate-the-digits-in-an-array) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/adityagarudkar96/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [1598-crawler-log-folder](https://github.com/adityagarudkar96/LeetCode/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityagarudkar96/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/adityagarudkar96/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
